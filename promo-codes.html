@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Promo Codes | Zara Larsson x Converse</title>
+    <meta
+      name="description"
+      content="Redeem Zara Larsson x Converse promo codes to reveal special tour prizes and catalog rewards."
+    />
+    <meta name="theme-color" content="#f5f5dc" />
+    <link rel="icon" type="image/png" href="white logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="promo-codes.js" defer></script>
+  </head>
+  <body class="promo-redeem-page">
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <nav class="navbar glass-card promo-navbar" aria-label="Promo page">
+        <a class="brand" href="index.html#home">
+          <img
+            class="brand-logo"
+            data-theme-logo
+            data-light-src="logoo.png"
+            data-dark-src="whitec zlxc.png"
+            src="logoo.png"
+            alt="Zara Larsson x Converse"
+            width="3639"
+            height="521"
+            decoding="async"
+          />
+        </a>
+
+        <div class="nav-links promo-nav-links">
+          <a href="index.html#promo">Promotion</a>
+          <a href="index.html#vip">VIP</a>
+          <a href="index.html#shop">Catalog</a>
+        </div>
+
+        <a class="button button-dark promo-home-link" href="index.html#promo">Back to Drop</a>
+      </nav>
+    </header>
+
+    <main class="promo-redeem-main">
+      <section class="section">
+        <div class="container">
+          <div class="promo-card glass-card promo-redeem-card">
+            <div class="promo-copy promo-redeem-copy">
+              <p class="eyebrow eyebrow-pink">Promo Codes</p>
+              <h1 class="promo-redeem-title">Enter a code. Reveal your reward.</h1>
+              <p class="section-copy">
+                Valid Zara Larsson x Converse promo codes unlock prizes from the collection. The first
+                code awards concert tickets, the second unlocks the VIP goodie box, and the rest reveal
+                random catalog rewards.
+              </p>
+
+              <div class="promo-points promo-redeem-points">
+                <div class="promo-point">
+                  <p class="eyebrow">What you can win</p>
+                  <p>Catalog items, a VIP goodie box, or Zara Larsson concert tickets.</p>
+                </div>
+                <div class="promo-point">
+                  <p class="eyebrow">How it works</p>
+                  <p>Type one valid promo code and the unlocked item will be added to your cart for FREE.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="promo-redeem-panel">
+              <form class="promo-redeem-form glass-card" id="promo-code-form">
+                <div class="promo-field">
+                  <label for="promo-code-input">Promo code</label>
+                  <input
+                    id="promo-code-input"
+                    name="promoCode"
+                    type="text"
+                    autocomplete="off"
+                    autocapitalize="characters"
+                    spellcheck="false"
+                    placeholder="Enter your promo code"
+                    aria-describedby="promo-code-help"
+                  />
+                </div>
+
+                <p class="promo-code-help" id="promo-code-help">
+                  Codes are case-insensitive. Valid prizes are automatically added to your cart for FREE.
+                </p>
+
+                <button class="button button-dark" type="submit">Reveal Prize</button>
+              </form>
+
+              <section class="promo-result glass-card" id="promo-result" aria-live="polite">
+                <p class="eyebrow eyebrow-pink">Prize Result</p>
+                <div class="promo-result-copy" id="promo-result-copy">
+                  <h2 class="promo-result-title">Waiting for a code!</h2>
+                  <p class="promo-result-text">
+                    Enter a valid code to unlock a collection item, the goodie box, or concert tickets!
+                  </p>
+                </div>
+                <figure class="promo-result-media" id="promo-result-media" hidden>
+                  <img id="promo-result-image" alt="" />
+                </figure>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

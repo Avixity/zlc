@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zara Larsson x Converse</title>
+    <meta
+      name="description"
+      content="Replay the Era - Zara Larsson x Converse, a nostalgic streetwear drop built in HTML, CSS, and JavaScript."
+    />
+    <meta name="theme-color" content="#f5f5dc" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="is-loading">
+    <div class="page-loader" id="page-loader" aria-hidden="true">
+      <div class="page-loader-mark">
+        <img
+          class="page-loader-logo"
+          src="logoo.png"
+          alt=""
+          width="3639"
+          height="521"
+          decoding="async"
+        />
+        <div class="page-loader-line">
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <nav class="navbar" id="navbar" aria-label="Primary">
+        <a class="brand" href="#home">
+          <img
+            class="brand-logo"
+            src="logoo.png"
+            alt="Zara Larsson x Converse"
+            width="3639"
+            height="521"
+            decoding="async"
+          />
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#home">Home</a>
+          <a href="#shop">Shop</a>
+          <a href="#customize">Customize</a>
+          <a href="#promo">Promo</a>
+          <a href="#vip">VIP</a>
+          <a href="#story">Story</a>
+          <a href="#cart" data-open-cart>Cart</a>
+        </div>
+
+        <a class="cart-pill" href="#cart" data-open-cart aria-label="Open cart">
+          <span>Cart</span>
+          <span class="cart-count" id="cart-count" aria-live="polite">00</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-bg">
+          <div class="hero-blob hero-blob-a"></div>
+          <div class="hero-blob hero-blob-b"></div>
+          <div class="hero-grid"></div>
+        </div>
+
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">2026 is the new 2016</p>
+            <h1 class="hero-title glitch-text">
+              Replay
+              <br />
+              the Era
+            </h1>
+            <p class="hero-subtitle">Zara Larsson x Converse - Back to when it felt real.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#shop">Shop Collection</a>
+              <a class="button button-glass" href="#customize">Customize Your Pair</a>
+            </div>
+
+            <div class="hero-copy-card glass-card reveal">
+              <p class="eyebrow">Drop Mood</p>
+              <p class="hero-copy-quote">
+                Scuffed edges, loud feelings,
+                <br />
+                and no interest in being polished.
+              </p>
+              <div class="hero-copy-stats">
+                <div class="hero-copy-stat">
+                  <span class="hero-copy-stat-value">10,000</span>
+                  <span>Limited pairs</span>
+                </div>
+                <div class="hero-copy-stat">
+                  <span class="hero-copy-stat-value">3</span>
+                  <span>Signature moods</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <figure class="hero-photo hero-photo-main glass-card parallax" data-speed-x="8" data-speed-y="5" data-rotate="0.55">
+              <img
+                src="ChatGPT Image Apr 29, 2026, 09_18_58 PM.png"
+                alt="Pink and black Converse campaign hero shot"
+                width="1537"
+                height="1023"
+                decoding="async"
+              />
+              <figcaption class="hero-photo-caption">
+                <span class="eyebrow eyebrow-pink">Lush Life Loop</span>
+                <p>Messy handwriting, soft cream rubber, zero cleanup.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="hero-photo hero-photo-tall hero-photo-top glass-card parallax" data-speed-x="-6" data-speed-y="-8" data-rotate="-0.7">
+              <img
+                src="ChatGPT Image Apr 29, 2026, 09_22_16 PM.png"
+                alt="Black low-top Converse campaign shot"
+                width="1122"
+                height="1402"
+                decoding="async"
+              />
+            </figure>
+
+            <figure class="hero-photo hero-photo-tall hero-photo-bottom glass-card parallax" data-speed-x="6" data-speed-y="9" data-rotate="0.8">
+              <img
+                src="ChatGPT Image Apr 29, 2026, 09_33_47 PM.png"
+                alt="Cream high-top Converse campaign shot"
+                width="1122"
+                height="1402"
+                decoding="async"
+              />
+            </figure>
+
+            <div class="hero-fact-card glass-card parallax" data-speed-x="-5" data-speed-y="4" data-rotate="-0.35">
+              <p class="eyebrow">Era Notes</p>
+              <p class="hero-fact-copy">
+                Premium streetwear built with soft edges, scuffed memories, and the chorus you never
+                stopped replaying.
+              </p>
+              <span class="tag">Raw / Rare</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="shop section" id="shop">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow">Shop the Drop</p>
+              <h2>Scuffed, sweet, impossible to fake.</h2>
+            </div>
+            <div class="pill-muted" id="product-count" aria-live="polite">14 items in rotation</div>
+          </div>
+
+          <div class="shop-layout">
+            <aside class="filters glass-card reveal" aria-label="Product filters">
+              <div class="filters-header">
+                <h3>Filters</h3>
+                <button class="text-button" id="reset-filters" type="button">Reset</button>
+              </div>
+
+              <div class="filter-group">
+                <p class="eyebrow">Size</p>
+                <div class="chip-group" id="size-filters"></div>
+              </div>
+
+              <div class="filter-group">
+                <p class="eyebrow">Color</p>
+                <div class="chip-group" id="color-filters"></div>
+              </div>
+
+              <div class="filter-group">
+                <p class="eyebrow">Category</p>
+                <div class="stacked-buttons" id="style-filters"></div>
+              </div>
+            </aside>
+
+            <div class="shop-content">
+              <div class="shop-toolbar reveal">
+                <label class="sort-pill" for="sort-select">
+                  <span>Sort</span>
+                  <select id="sort-select" aria-label="Sort products">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name">Name</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="product-grid" id="product-grid" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="customize section" id="customize">
+        <div class="container customize-layout">
+          <div class="customizer glass-card reveal">
+            <p class="eyebrow">Customizer</p>
+            <h2>Build the pair your camera roll remembers.</h2>
+            <p class="section-copy">
+              Pick the mood, stack the charms, and make it feel like a night that ended with glitter on
+              your shoelaces.
+            </p>
+
+            <div class="customizer-grid">
+              <div class="customizer-controls">
+                <div class="filter-group">
+                  <p class="eyebrow">Color picker</p>
+                  <div class="swatch-list" id="color-swatches"></div>
+                </div>
+
+                <div class="filter-group">
+                  <p class="eyebrow">Stickers</p>
+                  <div class="stacked-buttons" id="sticker-toggles"></div>
+                </div>
+
+                <button class="button button-dark button-full" id="generate-pair" type="button">
+                  Generate My 2016 Pair
+                </button>
+              </div>
+
+              <div class="preview-card" id="preview-card">
+                <div class="preview-shadow"></div>
+                <div class="shoe-stage">
+                  <img
+                    class="preview-shoe-image"
+                    id="preview-shoe-image"
+                    src="pink%20star.png"
+                    alt="Pastel Pink shoe preview with star charms"
+                    width="727"
+                    height="532"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="customize-side reveal">
+            <div class="spotlight-card">
+              <p class="eyebrow eyebrow-pink">Moodboard</p>
+              <p class="panel-quote">
+                Less polish,
+                <br />
+                more pulse.
+              </p>
+              <p class="spotlight-copy">
+                Every toggle is tuned for the anti-perfect energy that made the era unforgettable.
+              </p>
+            </div>
+
+            <div class="info-grid">
+              <div class="glass-card info-card">
+                <p class="eyebrow">Base tone</p>
+                <p class="info-value" id="base-tone-label">Pastel Pink</p>
+              </div>
+              <div class="glass-card info-card">
+                <p class="eyebrow">Charms on</p>
+                <p class="info-value" id="charms-label">Stars</p>
+              </div>
+            </div>
+
+            <div class="glass-card style-cue">
+              <p class="eyebrow">Style cue</p>
+              <p class="style-copy" id="style-copy">
+                A little off-center.
+                <br />
+                Exactly on feeling.
+              </p>
+              <p class="style-note" id="style-note">Stars on, pulse up, camera-roll approved.</p>
+              <button class="button button-dark button-full custom-add-button" id="custom-add-to-cart" type="button">
+                Add Custom Pair
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="promo section" id="promo">
+        <div class="container">
+          <div class="promo-card glass-card reveal">
+            <div class="promo-copy">
+              <p class="eyebrow eyebrow-pink">Promotion</p>
+              <h2>Buy the drop. Get a shot at the tour.</h2>
+              <p class="section-copy">
+                Every product purchase from the Zara Larsson x Converse collection gives buyers a chance
+                to win tickets to a Zara Larsson concert tour.
+              </p>
+
+              <div class="promo-points">
+                <div class="promo-point">
+                  <p class="eyebrow">How it works</p>
+                  <p>Shop any pair, hoodie, varsity, or cap from the collection to join the giveaway.</p>
+                </div>
+                <div class="promo-point">
+                  <p class="eyebrow">Why now</p>
+                  <p>The new apparel drop and tour energy land together as one replay-worthy campaign.</p>
+                </div>
+              </div>
+
+              <div class="hero-actions promo-actions">
+                <a class="button button-dark" href="#shop">Shop to Enter</a>
+                <a
+                  class="button button-glass"
+                  href="https://www.zaralarssonofficial.com/tour"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View Tour Dates
+                </a>
+              </div>
+            </div>
+
+            <figure class="promo-visual">
+              <img
+                src="Tour.png"
+                alt="Zara Larsson Midnight Sun Tour poster"
+                width="1024"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="promo-caption">
+                <p class="eyebrow eyebrow-pink">Ticket Giveaway</p>
+                <p>Concert-ticket chance unlocked with every product order from the drop.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="vip section vip-section" id="vip">
+        <div class="container">
+          <div class="promo-card promo-card-reverse glass-card reveal">
+            <div class="promo-copy">
+              <p class="eyebrow eyebrow-pink">VIP Perk</p>
+              <h2>VIP ticket holders also unlock curated goodie boxes.</h2>
+              <p class="section-copy">
+                Concert VIP ticket holders will also get special goodie boxes packed with different
+                products from the Zara Larsson x Converse drop.
+              </p>
+
+              <div class="promo-points">
+                <div class="promo-point">
+                  <p class="eyebrow">Inside the box</p>
+                  <p>Expect a mix of Converse pairs, hoodies, varsity jackets, caps, and collectible extras.</p>
+                </div>
+                <div class="promo-point">
+                  <p class="eyebrow">VIP only</p>
+                  <p>The box is framed as a premium concert add-on for fans holding VIP tour tickets.</p>
+                </div>
+              </div>
+
+              <div class="hero-actions promo-actions">
+                <a
+                  class="button button-dark"
+                  href="https://www.zaralarssonofficial.com/tour"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Visit Zara Larsson Tour
+                </a>
+                <a class="button button-glass" href="#promo">See Ticket Promotion</a>
+              </div>
+            </div>
+
+            <figure class="promo-visual promo-visual-wide">
+              <img
+                src="goodie box.png"
+                alt="VIP goodie box with Zara Larsson x Converse products"
+                width="1402"
+                height="1122"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="promo-caption">
+                <p class="eyebrow eyebrow-pink">Goodie Box Drop</p>
+                <p>VIP ticket holders get a premium box packed with different collection pieces.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="story section" id="story">
+        <div class="container">
+          <div class="story-layout">
+            <div class="story-image reveal slide-left">
+              <img
+                src="captured.png"
+                alt="Campaign mood image"
+                width="1254"
+                height="1254"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="story-image-overlay"></div>
+              <div class="story-caption">
+                <p class="eyebrow eyebrow-pink">Captured in motion</p>
+                <p>Some memories are better when they stay a little blown out.</p>
+              </div>
+            </div>
+
+            <div class="story-copy glass-card reveal slide-up">
+              <p class="eyebrow">Story</p>
+              <h2>Before perfect feeds, there was real expression.</h2>
+              <p class="section-copy">
+                Replay the era where every outfit felt accidental in the best way. The collection pulls
+                from voice-note confessions, smudged liner, and the kind of confidence that shows up
+                before the camera is ready.
+              </p>
+
+              <div class="story-pillars">
+                <div class="pillar-card">
+                  <p class="eyebrow">Freedom</p>
+                  <p>Soft forms, loud contrast, and room for chaos.</p>
+                </div>
+                <div class="pillar-card">
+                  <p class="eyebrow">Imperfection</p>
+                  <p>Textures that feel lived in, not over-approved.</p>
+                </div>
+                <div class="pillar-card">
+                  <p class="eyebrow">Youth</p>
+                  <p>Design that hits like a chorus you still know by heart.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-head reveal">
+            <div>
+              <p class="eyebrow">Social Frames</p>
+              <h2>A feed with a pulse.</h2>
+            </div>
+            <p class="social-copy">
+              Glitchy, glossy, and a little too close. Exactly how the good nights looked in hindsight.
+            </p>
+          </div>
+
+          <div class="social-grid" id="social-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="container footer-card">
+        <div class="marquee-wrap">
+          <div class="marquee-track">
+            <span>Replay the Era</span>
+            <span>Zara Larsson x Converse</span>
+            <span>Messy Youth Club</span>
+            <span>Lush Life Forever</span>
+            <span>Replay the Era</span>
+            <span>Zara Larsson x Converse</span>
+            <span>Messy Youth Club</span>
+            <span>Lush Life Forever</span>
+          </div>
+        </div>
+
+        <div class="footer-maisn">
+          <div>
+            <p class="eyebrow eyebrow-pink">Stay in the loop</p>
+            <h2>
+              Sign up for first access
+              <br />
+              before the next replay sells out.
+            </h2>
+          </div>
+
+          <form class="newsletter-form" id="newsletter-form">
+            <input
+              type="email"
+              name="email"
+              placeholder="Your email"
+              aria-label="Your email"
+              autocomplete="email"
+              required
+            />
+            <button class="button button-pink" type="submit">Join</button>
+          </form>
+        </div>
+
+        <div class="footer-meta">
+          <p>Zara Larsson x Converse</p>
+          <p>2026 is the new 2016</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="cart-modal hidden" id="cart-modal" aria-hidden="true">
+      <div class="cart-backdrop" data-close-cart></div>
+      <aside class="cart-drawer" aria-labelledby="cart-title" aria-modal="true" role="dialog">
+        <div class="cart-drawer-head">
+          <div>
+            <p class="eyebrow">Cart</p>
+            <h2 id="cart-title">Your Replay Picks</h2>
+          </div>
+          <button class="cart-close" id="cart-close" type="button" aria-label="Close cart">Close</button>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-footer">
+          <div class="cart-total-row">
+            <span>Total</span>
+            <strong id="cart-total">Rs 0</strong>
+          </div>
+          <button class="button button-dark button-full" id="checkout-button" type="button">Checkout</button>
+        </div>
+      </aside>
+    </div>
+  </body>
+</html>
