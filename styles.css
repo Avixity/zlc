@@ -2125,6 +2125,43 @@ body[data-theme="dark"] .promo-result.is-invalid {
 }
 
 @media (max-width: 1100px) {
+  .navbar {
+    gap: 20px;
+    padding: 16px 24px;
+  }
+
+  .brand-logo {
+    width: clamp(170px, 15vw, 220px);
+  }
+
+  .nav-links {
+    gap: 22px;
+    padding-left: 18px;
+  }
+
+  .nav-links a {
+    font-size: 0.74rem;
+    letter-spacing: 0.24em;
+  }
+
+  .navbar-tools {
+    gap: 10px;
+  }
+
+  .theme-toggle {
+    padding: 8px 10px;
+  }
+
+  .theme-toggle-label {
+    display: none;
+  }
+
+  .theme-toggle-value {
+    min-width: 58px;
+    min-height: 32px;
+    padding: 0 10px;
+  }
+
   .hero-layout,
   .customize-layout,
   .story-layout,
@@ -2184,6 +2221,45 @@ body[data-theme="dark"] .promo-result.is-invalid {
 
   .story-pillars {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 960px) {
+  .navbar {
+    gap: 14px;
+    padding: 14px 18px;
+  }
+
+  .brand-logo {
+    width: clamp(150px, 13vw, 190px);
+  }
+
+  .nav-links {
+    gap: 16px;
+    padding-left: 22px;
+  }
+
+  .nav-links a {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+  }
+
+  .navbar-tools {
+    gap: 8px;
+  }
+
+  .theme-toggle {
+    padding: 7px 9px;
+  }
+
+  .theme-toggle-value,
+  .cart-count {
+    min-width: 30px;
+    min-height: 30px;
+  }
+
+  .cart-pill {
+    padding: 8px 12px;
   }
 }
 

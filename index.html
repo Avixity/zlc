@@ -24,6 +24,9 @@
       <div class="page-loader-mark">
         <img
           class="page-loader-logo"
+          data-theme-logo
+          data-light-src="logoo.png"
+          data-dark-src="whitec zlxc.png"
           src="logoo.png"
           alt=""
           width="3639"
@@ -43,6 +46,9 @@
         <a class="brand" href="#home">
           <img
             class="brand-logo"
+            data-theme-logo
+            data-light-src="logoo.png"
+            data-dark-src="whitec zlxc.png"
             src="logoo.png"
             alt="Zara Larsson x Converse"
             width="3639"
@@ -71,13 +77,19 @@
           <a href="#promo">Promo</a>
           <a href="#vip">VIP</a>
           <a href="#story">Story</a>
-          <a href="#cart" data-open-cart>Cart</a>
         </div>
 
-        <a class="cart-pill" href="#cart" data-open-cart aria-label="Open cart">
-          <span>Cart</span>
-          <span class="cart-count" id="cart-count" aria-live="polite">00</span>
-        </a>
+        <div class="navbar-tools">
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
+            <span class="theme-toggle-label">Theme</span>
+            <span class="theme-toggle-value">Dark</span>
+          </button>
+
+          <a class="cart-pill" href="#cart" data-open-cart aria-label="Open cart">
+            <span>Cart</span>
+            <span class="cart-count" id="cart-count" aria-live="polite">00</span>
+          </a>
+        </div>
       </nav>
     </header>
 
@@ -330,6 +342,7 @@
 
               <div class="hero-actions promo-actions">
                 <a class="button button-dark" href="#shop">Shop to Enter</a>
+                <a class="button button-glass" href="promo-codes.html">Redeem Promo Code</a>
                 <a
                   class="button button-glass"
                   href="https://www.zaralarssonofficial.com/tour"
@@ -487,7 +500,7 @@
           </div>
         </div>
 
-        <div class="footer-maisn">
+        <div class="footer-main">
           <div>
             <p class="eyebrow eyebrow-pink">Stay in the loop</p>
             <h2>

@@ -4,6 +4,7 @@ const promoResult = document.getElementById("promo-result");
 const promoResultCopy = document.getElementById("promo-result-copy");
 const promoResultMedia = document.getElementById("promo-result-media");
 const promoResultImage = document.getElementById("promo-result-image");
+const themeToggle = document.getElementById("theme-toggle");
 const themeColorMeta = document.querySelector('meta[name="theme-color"]');
 const themeLogos = document.querySelectorAll("[data-theme-logo]");
 
@@ -96,14 +97,28 @@ function pickRandomPrize(prizes) {
   return prizes[Math.floor(Math.random() * prizes.length)];
 }
 
-function applyTheme() {
-  let theme = "light";
+function syncThemeToggle(theme) {
+  if (!themeToggle) {
+    return;
+  }
 
+  themeToggle.setAttribute("aria-pressed", String(theme === "dark"));
+  const value = themeToggle.querySelector(".theme-toggle-value");
+  if (value) {
+    value.textContent = theme === "dark" ? "Light" : "Dark";
+  }
+}
+
+function loadThemePreference() {
   try {
-    theme = window.localStorage.getItem(THEME_STORAGE_KEY) === "dark" ? "dark" : "light";
+    return window.localStorage.getItem(THEME_STORAGE_KEY) === "dark" ? "dark" : "light";
   } catch (error) {
     console.warn("Unable to load theme preference.", error);
+    return "light";
   }
+}
+
+function applyTheme(theme = loadThemePreference()) {
 
   document.body.dataset.theme = theme;
 
@@ -117,6 +132,8 @@ function applyTheme() {
       logo.src = source;
     }
   });
+
+  syncThemeToggle(theme);
 }
 
 function loadCartState() {
@@ -231,6 +248,29 @@ function showRedeemedCode() {
 }
 
 applyTheme();
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const nextTheme = document.body.dataset.theme === "dark" ? "light" : "dark";
+    applyTheme(nextTheme);
+
+    try {
+      window.localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
+    } catch (error) {
+      console.warn("Unable to save theme preference.", error);
+    }
+  });
+}
+
+window.addEventListener("pageshow", () => {
+  applyTheme();
+});
+
+window.addEventListener("storage", (event) => {
+  if (event.key === THEME_STORAGE_KEY) {
+    applyTheme();
+  }
+});
 
 promoCodeForm.addEventListener("submit", (event) => {
   event.preventDefault();
